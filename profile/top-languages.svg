@@ -26,7 +26,7 @@
       <g transform="translate(225, 85)">
         <circle cx="5" cy="5" r="5" fill="#3572A5"/>
         <text x="16" y="9" class="stat-label">Python</text>
-        <text x="140" y="9" class="stat-value">27.5%</text>
+        <text x="140" y="9" class="stat-value">27.4%</text>
       </g>
     
       <g transform="translate(25, 110)">
